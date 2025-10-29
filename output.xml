@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1.1 (Python 3.11.9 on win32)" generated="2025-10-29T14:50:57.604754" rpa="false" schemaversion="5">
+<suite id="s1" name="C" source="F:\Visual Stduio Code\Workspace\RobotFramework\Test2\c.robot">
+<test id="s1-t1" name="TC1:" line="5">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-10-29T14:50:57.692727" level="INFO">HEllo World</msg>
+<arg>HEllo World</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-10-29T14:50:57.692727" elapsed="0.001047"/>
+</kw>
+<status status="PASS" start="2025-10-29T14:50:57.690725" elapsed="0.003049"/>
+</test>
+<status status="PASS" start="2025-10-29T14:50:57.608755" elapsed="0.087970"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="C">C</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
